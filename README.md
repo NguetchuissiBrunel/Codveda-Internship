@@ -1,5 +1,9 @@
 # Codveda Data Science Internship Projects
 
+![Codveda Data Science](ressources/Screenshot%202026-03-11%20083900.png)
+![Content Overview](ressources/Screenshot%202026-03-11%20083929.png)
+
+
 This repository contains the tasks completed during the Data Science internship at Codveda Technology.
 
 ## Project Structure
